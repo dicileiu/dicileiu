@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Dici. 🐑</h1>
+<h1 align="center">Hey, I'm dicileiu. 🐑</h1>
 <p align="center">
   <b>Turning curiosity into things that actually work.</b>
   <br />
@@ -23,15 +23,6 @@ I'm always exploring what I can build next.
 - SEO, GEO & data analytics
 - Mini-games & interactive experiences
 
-### 🛠️ My toolbox
-
-`TypeScript` `JavaScript` `Vue` `React`
-`Next.js` `Node.js` `Python` `SQLite`
-
 ### 🌱 My philosophy
 
-Build useful things. Stay curious. Keep shipping.
-
-<p align="center">
-  <i>保持好奇，持续创造。</i>
-</p>
+Envision through design. Build with code. Advance through innovation.
