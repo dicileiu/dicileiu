@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm dicileiu. 🐑</h1>
+<h1 align="center">Hey, I'm Dici. 🐑</h1>
 <p align="center">
   <b>Turning curiosity into things that actually work.</b>
   <br />
